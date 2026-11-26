@@ -1,0 +1,746 @@
+{
+ "1000": {
+  "rotulo": "Eixo estr. longo · Ø35 × ≈245 mm",
+  "fonte": "foto + descrição"
+ },
+ "1001": {
+  "rotulo": "Eixo estr. esq. · Ø35 × ≈245 mm",
+  "fonte": "foto + descrição"
+ },
+ "1002": {
+  "rotulo": "Eixo estr. curto · Ø35 × ≈200 mm",
+  "fonte": "foto + descrição"
+ },
+ "1003": {
+  "rotulo": "Eixo estr. superior · Ø30 × ≈230 mm",
+  "fonte": "foto + descrição"
+ },
+ "1004": {
+  "rotulo": "Eixo estr. inferior dir. · Ø30 × ≈220 mm",
+  "fonte": "foto + descrição"
+ },
+ "1005": {
+  "rotulo": "Eixo estr. inferior esq. · Ø30 × ≈230 mm",
+  "fonte": "foto + descrição"
+ },
+ "1006": {
+  "rotulo": "Eixo estr. curto · Ø35 × ≈230 mm",
+  "fonte": "foto + descrição"
+ },
+ "1007": {
+  "rotulo": "Eixo quad. direito · ≈Ø35 × ≈240 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1008": {
+  "rotulo": "Eixo quad. esquerdo · ≈Ø35 × ≈255 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1009": {
+  "rotulo": "Eixo quad. curto · ≈Ø37 × ≈220 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1010": {
+  "rotulo": "Eixo cx. transmissão · ≈Ø30 × ≈250 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1011": {
+  "rotulo": "Eixo estr. Romeu e Julieta · ≈Ø25 × ≈280 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1012": {
+  "rotulo": "Eixo estr. carreta · Ø35 × ≈295 mm",
+  "fonte": "foto + descrição"
+ },
+ "1013": {
+  "rotulo": "Eixo de interligação · ≈Ø30 × ≈300 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1014": {
+  "rotulo": "Eixo cx. 03 pontas · ≈Ø30 × ≈310 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1015": {
+  "rotulo": "Eixo liso longo cx. inferior · ≈Ø30 × ≈320 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1016": {
+  "rotulo": "Eixo tração cardã · ≈Ø30 × ≈290 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1017": {
+  "rotulo": "Eixo liso chupim · ≈Ø30 × ≈195 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1018": {
+  "rotulo": "Ponteira 185 mm · ≈Ø22 / ≈Ø44",
+  "fonte": "foto + descrição (comprimento)"
+ },
+ "1019": {
+  "rotulo": "Ponteira 185 mm lisa · ≈Ø25 / ≈Ø42",
+  "fonte": "foto + descrição (comprimento)"
+ },
+ "1020": {
+  "rotulo": "Ponteira 295 mm TR · ≈Ø22 / ≈Ø36",
+  "fonte": "foto + descrição (comprimento)"
+ },
+ "1021": {
+  "rotulo": "Ponteira 295 mm KR · ≈Ø20 / ≈Ø36",
+  "fonte": "foto + descrição (comprimento)"
+ },
+ "1022": {
+  "rotulo": "Ponteira 285 mm pallets · ≈Ø26 / ≈Ø34",
+  "fonte": "foto + descrição (comprimento)"
+ },
+ "1023": {
+  "rotulo": "Ponta curva 120 mm · ≈Ø32 / ≈Ø46",
+  "fonte": "foto + descrição (comprimento)"
+ },
+ "1024": {
+  "rotulo": "Ponta curva 125 mm · ≈Ø34 / ≈Ø46",
+  "fonte": "foto + descrição (comprimento)"
+ },
+ "1025": {
+  "rotulo": "Eixo enrolador cabo de aço · ≈Ø25 × ≈265 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1026": {
+  "rotulo": "Pinhão sem-fim · ≈ Ø30 × 300 mm · 1 entrada · passo ≈ 11",
+  "fonte": "foto (proporções medidas no eixo, ≈6 filetes no sem-fim) + perfil 20°"
+ },
+ "1027": {
+  "rotulo": "Pinhão giro cabo de aço · ≈ Ø27 × 175 mm · rosca ≈ M14",
+  "fonte": "foto (proporções estimadas)"
+ },
+ "1028": {
+  "rotulo": "Ponteira interm. roscas · ≈Ø26 / ≈Ø44 × ≈150 mm",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1029": {
+  "rotulo": "Ponteira interm. Q.28 Mega · □28 × ≈125 mm",
+  "fonte": "foto + descrição (quadrado 28)"
+ },
+ "1030": {
+  "rotulo": "Bucha estriada Ø35 (6 estrias 1 3/8\") · ≈Ø52 × ≈57 mm",
+  "fonte": "foto + padrão TDP 1 3/8\" 6 estrias"
+ },
+ "1031": {
+  "rotulo": "Bucha estriada Ø30 (6 estrias) · ≈Ø55 × ≈52 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1032": {
+  "rotulo": "Bucha quadrada 28 mm · ≈Ø50 × ≈55 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1033": {
+  "rotulo": "Bucha intermediária de roscas (furo quadrado) · ≈Ø66 × ≈73 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1034": {
+  "rotulo": "Bucha estriada \"Romeu e Julieta\" · ≈Ø60 × ≈85 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1035": {
+  "rotulo": "Bucha do pinhão · ≈Ø45 × Ø30 × ≈90 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1036": {
+  "rotulo": "Engr. cônica cx. transm. · Z15 · m ≈ 4 · ≈ Ø66",
+  "fonte": "foto (Z contado) + geometria cônica DIN 20°"
+ },
+ "1037": {
+  "rotulo": "Engr. cônica cx. transm. carreta · Z16 · m ≈ 3,5 · ≈ Ø61",
+  "fonte": "foto (Z contado) + geometria cônica DIN 20°"
+ },
+ "1053": {
+  "rotulo": "Engr. grande do giro · Z ≈ 52 · m ≈ 4 · ≈ Ø216",
+  "fonte": "foto frontal (Z contado pelo passo angular, proporções)"
+ },
+ "1054": {
+  "rotulo": "Engr. pequena do giro · Z12 · m ≈ 4 · ≈ Ø58 × 34",
+  "fonte": "foto (Z contado, proporções)"
+ },
+ "1055": {
+  "rotulo": "Movimentador dentado (coroa externa) · ≈ Z92 · m ≈ 5 · ≈ Ø470",
+  "fonte": "foto (passo dos dentes e largura da aba medidos na foto; Ø estimado)"
+ },
+ "1056": {
+  "rotulo": "Corpo cx. transmissão angular · fundido · flanges ≈Ø160 · 4 furos",
+  "fonte": "foto"
+ },
+ "1057": {
+  "rotulo": "Tampa menor cx. transmissão · flange ≈Ø160 · 4 furos",
+  "fonte": "foto"
+ },
+ "1058": {
+  "rotulo": "Tampa menor cx. transmissão (alta) · flange ≈Ø160 · 4 furos",
+  "fonte": "foto"
+ },
+ "1059": {
+  "rotulo": "Cubo superior cx. transmissão · flange ≈Ø150 · 3 furos",
+  "fonte": "foto"
+ },
+ "1060": {
+  "rotulo": "Cubo inferior cx. transmissão · flange ≈Ø150 · 3 furos",
+  "fonte": "foto"
+ },
+ "1061": {
+  "rotulo": "Junta 04 furos · papelão · ≈Ø160 × Ø108",
+  "fonte": "foto"
+ },
+ "1062": {
+  "rotulo": "Mancal 72 · caixa p/ rolamento Ø72 · ≈150 × 150 mm",
+  "fonte": "foto + descrição (alojamento Ø72)"
+ },
+ "1063": {
+  "rotulo": "Cinta giro TR · ≈ Ø320 · com orelhas e parafuso",
+  "fonte": "foto (proporções estimadas)"
+ },
+ "1064": {
+  "rotulo": "Extensão TDP 1 3/8\" 6 estrias · 100 mm · Ø≈52",
+  "fonte": "foto + padrão TDP 1 3/8\" 6 estrias (ASAE/ISO 500)"
+ },
+ "1065": {
+  "rotulo": "Extensão TDP 1 3/8\" 6 estrias · 120 mm · Ø≈52",
+  "fonte": "foto + padrão TDP 1 3/8\" 6 estrias (ASAE/ISO 500)"
+ },
+ "1066": {
+  "rotulo": "Extensão TDP 1 3/8\" 6 estrias · 150 mm · Ø≈52",
+  "fonte": "foto + padrão TDP 1 3/8\" 6 estrias (ASAE/ISO 500)"
+ },
+ "1067": {
+  "rotulo": "Extensão TDP 1 3/8\" 6 estrias · 165 mm · Ø≈52",
+  "fonte": "foto + padrão TDP 1 3/8\" 6 estrias (ASAE/ISO 500)"
+ },
+ "1068": {
+  "rotulo": "Extensão TDP 1 3/8\" 6 estrias · 175 mm · Ø≈52",
+  "fonte": "foto + padrão TDP 1 3/8\" 6 estrias (ASAE/ISO 500)"
+ },
+ "1069": {
+  "rotulo": "Extensão TDP 1 3/8\" 6 estrias · 250 mm · Ø≈52",
+  "fonte": "foto + padrão TDP 1 3/8\" 6 estrias (ASAE/ISO 500)"
+ },
+ "1070": {
+  "rotulo": "Bucha eixo entrada redutor · ≈Ø50 × ≈187 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1071": {
+  "rotulo": "Eixo de fixação do mancal · Ø5/8\" UNC × ≈100 mm",
+  "fonte": "foto + descrição"
+ },
+ "1072": {
+  "rotulo": "Parafuso sext. Ø5/8\" × 2\" UNC · cabeça c/ sextavado interno",
+  "fonte": "foto + descrição (cabeça 15/16\")"
+ },
+ "1073": {
+  "rotulo": "Conj. alongador de graxeira · mangueira ≈Ø14 × ≈300",
+  "fonte": "foto"
+ },
+ "1074": {
+  "rotulo": "Mancal intermediário inferior · anel ≈Ø102 × 60 + braço tubular ≈Ø42",
+  "fonte": "foto"
+ },
+ "1075": {
+  "rotulo": "Mancal intermediário superior · anel ≈Ø125 × 70 c/ 2 orelhas",
+  "fonte": "foto"
+ },
+ "1076": {
+  "rotulo": "Mancal intermediário das gavetas · anel ≈Ø90 × 48 + 2 pinos ≈Ø22",
+  "fonte": "foto"
+ },
+ "1077": {
+  "rotulo": "Mancal intermediário dos pallets · anel ≈Ø100 × 45 + braço ≈Ø32",
+  "fonte": "foto"
+ },
+ "1078": {
+  "rotulo": "Bucha do mancal intermediário (TR) · ≈Ø76 × Ø46 × 64",
+  "fonte": "foto"
+ },
+ "1079": {
+  "rotulo": "Mangueira 1/4\" 2 tramas × 3500 mm · rolo c/ terminais 90°",
+  "fonte": "foto + descrição"
+ },
+ "1080": {
+  "rotulo": "Mangueira 1/4\" 1 trama × 3500 mm · rolo c/ terminais",
+  "fonte": "foto + descrição"
+ },
+ "1081": {
+  "rotulo": "Cilindro hidr. simples ação Ø63 × curso 570 mm · olhal/garfo",
+  "fonte": "foto + descrição"
+ },
+ "1082": {
+  "rotulo": "Curva s/ suporte (TR) · gomada, boca ≈Ø340, flange inferior",
+  "fonte": "foto"
+ },
+ "1083": {
+  "rotulo": "Curva c/ suporte (TR) · gomada, boca ≈Ø340",
+  "fonte": "foto"
+ },
+ "1084": {
+  "rotulo": "Tubulação traseira (TR) · tubo ≈Ø220 × 480 c/ derivação ≈Ø200",
+  "fonte": "foto"
+ },
+ "1085": {
+  "rotulo": "Conjunto violão (TR) · caixa de transmissão ≈560 × 230 × 110",
+  "fonte": "foto"
+ },
+ "1086": {
+  "rotulo": "Kit do giro c/ redutor coroa/sem-fim e manivela",
+  "fonte": "foto (montagem e medidas estimadas)"
+ },
+ "1087": {
+  "rotulo": "Redutor coroa/sem-fim 1:35 · ≈ 200 × 170 × 230",
+  "fonte": "foto (tipo WP fundido, proporções estimadas)"
+ },
+ "1088": {
+  "rotulo": "Comando DP/SA · reservatório 2,5 L · bomba inox ≈Ø75 + registro",
+  "fonte": "foto + descrição"
+ },
+ "1089": {
+  "rotulo": "Bomba hidráulica inox 10 · ≈Ø75 × 115 mm (+ ponta de eixo)",
+  "fonte": "foto + descrição"
+ },
+ "1090": {
+  "rotulo": "Kit êmbolo montado · ≈Ø60 × 46 mm (PU vermelho/amarelo + O-rings)",
+  "fonte": "foto"
+ },
+ "1091": {
+  "rotulo": "Registro do hidráulico · 1/2\" ≈ c/ alavanca azul",
+  "fonte": "foto"
+ },
+ "1092": {
+  "rotulo": "Manípulo do hidráulico · ≈Ø62 com fuso M10 ≈",
+  "fonte": "foto"
+ },
+ "1093": {
+  "rotulo": "Reparo do manípulo · haste ≈M12 c/ flange 2 furos ≈84 mm",
+  "fonte": "foto"
+ },
+ "1094": {
+  "rotulo": "Sede do registro · bloco alumínio ≈50 × 46 × 40 mm",
+  "fonte": "foto"
+ },
+ "1095": {
+  "rotulo": "Kit reparo bomba inox 10 · O-rings ≈Ø77 + vedações",
+  "fonte": "foto"
+ },
+ "1096": {
+  "rotulo": "Kit reparo comando completo · arruelas, molas, anilhas, O-rings, tubo",
+  "fonte": "foto"
+ },
+ "1097": {
+  "rotulo": "Kit reparo pistão TR antigo · vedações U ≈Ø60 + O-rings",
+  "fonte": "foto"
+ },
+ "1098": {
+  "rotulo": "Kit reparo pistão TR novo · 7 O-rings ≈Ø19–74",
+  "fonte": "foto"
+ },
+ "1099": {
+  "rotulo": "Kit reparo pistão Otimizza · guia azul, fita PTFE ≈Ø79, O-rings",
+  "fonte": "foto"
+ },
+ "1100": {
+  "rotulo": "Cilindro ISO Ø32 × curso 770 mm dupla ação · tirantes, G1/8, M10×1,25",
+  "fonte": "foto + referência web (ISO 15552 Ø32: rosca M10×1,25, pórticos G1/8; cabeçote ≈45 mm)"
+ },
+ "1101": {
+  "rotulo": "Válvula 5/2 vias botão trava 1/8\" · ≈72 × 25 × 30 mm (na cartela)",
+  "fonte": "foto + descrição"
+ },
+ "1102": {
+  "rotulo": "Válvula 5/2 vias botão trava 1/4\" · ≈92 × 32 × 38 mm (na cartela)",
+  "fonte": "foto + descrição"
+ },
+ "1103": {
+  "rotulo": "Kit reparo cilindro ISO Ø32 · haste ≈Ø12 (no saco)",
+  "fonte": "foto + descrição"
+ },
+ "1104": {
+  "rotulo": "Kit reparo cilindro ISO Ø50 · haste ≈Ø20 (no saco)",
+  "fonte": "foto + descrição"
+ },
+ "1105": {
+  "rotulo": "Kit reparo cilindro ISO Ø63 · haste ≈Ø20 (no saco)",
+  "fonte": "foto + descrição"
+ },
+ "1106": {
+  "rotulo": "Kit reparo cilindro ISO Ø80 · haste ≈Ø25 (no saco)",
+  "fonte": "foto + descrição"
+ },
+ "1107": {
+  "rotulo": "Kit reparo cilindro ISO Ø100 · haste ≈Ø25 (no saco)",
+  "fonte": "foto + descrição"
+ },
+ "1108": {
+  "rotulo": "Tampão fechado · sext. ≈62 · rosca ≈Ø48",
+  "fonte": "foto"
+ },
+ "1109": {
+  "rotulo": "Tampão aberto · sext. ≈62 · rosca ≈Ø48",
+  "fonte": "foto"
+ },
+ "1110": {
+  "rotulo": "Respiro cx. transmissão · rosca ≈M20",
+  "fonte": "foto"
+ },
+ "1116": {
+  "rotulo": "Luva CW-166F · Ø25,4 c/ chaveta · cubo longo",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1117": {
+  "rotulo": "Luva TA-174 F · quadrado 22,22 · cubo longo",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1118": {
+  "rotulo": "Luva CC1510 · estriada Ø35 (1 3/8\" 6 estr.) · engate rápido",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1119": {
+  "rotulo": "Luva CC10 · estriada Ø35 (1 3/8\" 6 estr.) · engate rápido",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1120": {
+  "rotulo": "Luva CC11 F · quadrado 22,22",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1121": {
+  "rotulo": "Luva CC12 F · quadrado 28,65",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1122": {
+  "rotulo": "Luva CC13 F · Ø30 FT",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1123": {
+  "rotulo": "Luva CC19 F · Ø30 FT · c/ rasgo de chaveta (≈8)",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1124": {
+  "rotulo": "Luva CC121 F · Ø25,4 c/ chaveta",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1125": {
+  "rotulo": "Luva CC1511 F · quadrado 22,22",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1126": {
+  "rotulo": "Luva CC1512 F · quadrado 28,65",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1127": {
+  "rotulo": "Luva CC1513 F · Ø30 FT",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1128": {
+  "rotulo": "Luva CC1519 F · Ø25,40 c/ chaveta",
+  "fonte": "foto + referência web (garfos de cardã agrícola série leve)"
+ },
+ "1129": {
+  "rotulo": "Cruzeta CC04 · ≈22 × 54 · c/ 4 anéis trava e graxeira",
+  "fonte": "foto + referência web (cruzetas de cardã agrícola série leve)"
+ },
+ "1130": {
+  "rotulo": "Cruzeta CC45 · ≈23,8 × 61,3 · c/ 4 anéis trava e graxeira",
+  "fonte": "foto + referência web (cruzetas de cardã agrícola série leve)"
+ },
+ "1131": {
+  "rotulo": "Tubo CC07 · quadrado 28,3 × 22,22 · ≈260 mm",
+  "fonte": "foto + descrição"
+ },
+ "1132": {
+  "rotulo": "Barra CC08 · quadrada 22,22 × 22,22 · ≈260 mm",
+  "fonte": "foto + descrição"
+ },
+ "1133": {
+  "rotulo": "Pino de segurança · ≈Ø12 × 160 mm · cabeça Ø≈28",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1134": {
+  "rotulo": "Tampa plástica aberta · Ø≈116 · 2 furos de fixação",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1135": {
+  "rotulo": "Tampa plástica fechada · Ø≈116 · 2 furos de fixação",
+  "fonte": "foto (medidas estimadas)"
+ },
+ "1136": {
+  "rotulo": "Capacete de proteção p/ curvas · Ø≈140 × 104",
+  "fonte": "foto (forma e medidas estimadas)"
+ },
+ "1137": {
+  "rotulo": "Carenagem (guia) de corrente · polietileno UHMW · ≈ 110 × 50 × 20",
+  "fonte": "foto (proporções estimadas)"
+ },
+ "1138": {
+  "rotulo": "Fecho da capota · borracha com alça em T · ≈190 mm",
+  "fonte": "foto"
+ },
+ "1142": {
+  "rotulo": "Flanger eng. Z66 tubo vertical · ≈ Ø300 × 4,75 · 6 furos ≈ Ø11",
+  "fonte": "foto (proporções estimadas)"
+ },
+ "1143": {
+  "rotulo": "Redução (elo de redução) ASA 60 · p 19,05 · rolo 11,91",
+  "fonte": "foto + norma ANSI B29.1 (ASA 60)"
+ },
+ "1145": {
+  "rotulo": "Redução (elo de redução) ASA 80 · p 25,4 · rolo 15,88",
+  "fonte": "foto + norma ANSI B29.1 (ASA 80)"
+ },
+ "1147": {
+  "rotulo": "Redução (elo de redução) ASA 80-H · p 25,4 · placa 4,0",
+  "fonte": "foto + norma ANSI B29.1 (ASA 80-H, série pesada)"
+ },
+ "1172": {
+  "rotulo": "Helicoide duplo s/ bucha · ≈Ø240 passo ≈240",
+  "fonte": "foto + referência de roscas transportadoras (passo ≈ diâmetro)"
+ },
+ "1173": {
+  "rotulo": "Helicoide simples s/ bucha · ≈Ø250 passo ≈250",
+  "fonte": "foto + referência de roscas transportadoras (passo ≈ diâmetro)"
+ },
+ "1174": {
+  "rotulo": "Eixo longo cx. transm. C80-D · ≈Ø40 × ≈360 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1175": {
+  "rotulo": "Eixo curto cx. transm. C45-D · ≈Ø38 × ≈210 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1176": {
+  "rotulo": "Eixo longo cx. S/40 C399 · ≈Ø36 × ≈255 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1177": {
+  "rotulo": "Eixo curto cx. S/40 C400 · ≈Ø42 × ≈160 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1178": {
+  "rotulo": "Eixo médio cx. pesada C255-A · ≈Ø40 × ≈210 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1179": {
+  "rotulo": "Eixo cx. reforçada C406 · ≈Ø50 × ≈205 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1180": {
+  "rotulo": "Eixo liso C405 · ≈Ø42 × ≈200 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1181": {
+  "rotulo": "Ponteira intermediária S/Ouro C177-A · ≈Ø55 × ≈220 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1182": {
+  "rotulo": "Ponteira intermediária S/40 C423 · ≈Ø60 × ≈220 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1183": {
+  "rotulo": "Eixo engate cardã C255-C · ≈Ø40 × ≈245 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1184": {
+  "rotulo": "Eixo de ligação C441 · ≈Ø32 × ≈330 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1185": {
+  "rotulo": "Ponteira C293 · ≈Ø62 × ≈135 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1186": {
+  "rotulo": "Ponteira C419 · ≈Ø80 × ≈107 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1187": {
+  "rotulo": "Eixo estriado curto C80-C · ≈Ø40 × ≈236 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1188": {
+  "rotulo": "Eixo estriado C438 · ≈Ø34 × ≈363 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1189": {
+  "rotulo": "Eixo do pinhão C344-6 · ≈Ø38 × ≈370 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1190": {
+  "rotulo": "Engr. cx. transm. S/OURO C20-B · Z20 · m ≈ 3,5 · ≈ Ø75",
+  "fonte": "foto (Z contado) + geometria cônica DIN 20°"
+ },
+ "1191": {
+  "rotulo": "Engr. cx. transm. S/40 C401 · Z15 · m ≈ 4 · ≈ Ø66",
+  "fonte": "foto (Z contado) + geometria cônica DIN 20°"
+ },
+ "1192": {
+  "rotulo": "Bucha intermediária S/Ouro C343 · ≈Ø60 × ≈81 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1193": {
+  "rotulo": "Bucha intermediária S/40 C343-A · ≈Ø64 × ≈67 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1194": {
+  "rotulo": "Bucha intermediária de roscas S/40 C424 · ≈Ø60 × ≈80 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1195": {
+  "rotulo": "Bucha intermediária de roscas S/Ouro C211-A · ≈Ø56 × ≈82 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1196": {
+  "rotulo": "Bucha de ligação C381 · ≈Ø54 × ≈90 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1197": {
+  "rotulo": "Bucha tubo vertical C213-B · ≈Ø62 × ≈73 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1198": {
+  "rotulo": "Corpo cx. transm. sup. S/Ouro C118-B · ≈110 mm",
+  "fonte": "foto"
+ },
+ "1199": {
+  "rotulo": "Corpo cx. transm. inf. S/Ouro C118-C · ≈110 mm",
+  "fonte": "foto"
+ },
+ "1200": {
+  "rotulo": "Corpo cx. transm. bloco S/Ouro C118-D · ≈110 mm",
+  "fonte": "foto"
+ },
+ "1201": {
+  "rotulo": "Corpo cx. transm. bloco S/40 C394 · ≈120 mm",
+  "fonte": "foto"
+ },
+ "1202": {
+  "rotulo": "Corpo cx. transm. inf. S/40 C395 · ≈120 mm",
+  "fonte": "foto"
+ },
+ "1203": {
+  "rotulo": "Corpo cx. transm. sup. S/40 C396 · ≈120 mm",
+  "fonte": "foto"
+ },
+ "1204": {
+  "rotulo": "Mancal lateral S/Ouro C119-A · placa ≈165 × 155",
+  "fonte": "foto"
+ },
+ "1205": {
+  "rotulo": "Tampa da caixa S/Ouro C84 · ≈110 × 110",
+  "fonte": "foto"
+ },
+ "1206": {
+  "rotulo": "Mancal lateral S/40 C397 · placa ≈150 × 150 + caixa ≈Ø120",
+  "fonte": "foto"
+ },
+ "1207": {
+  "rotulo": "Tampa da caixa S/40 C398 · ≈120 × 120",
+  "fonte": "foto"
+ },
+ "1208": {
+  "rotulo": "Mancal da rosca inferior C294-C · flange ≈Ø160, 6 furos",
+  "fonte": "foto"
+ },
+ "1209": {
+  "rotulo": "Mancal da rosca superior C22 · placa ≈150 × 150 + caixa ≈Ø120",
+  "fonte": "foto"
+ },
+ "1210": {
+  "rotulo": "Mancal da rosca inferior C418 · flange ≈Ø170 + cubo ≈Ø104",
+  "fonte": "foto"
+ },
+ "1211": {
+  "rotulo": "Mancal do pinhão C32-A · fundido, base ≈150 × 55, furo roscado ≈Ø32",
+  "fonte": "foto"
+ },
+ "1212": {
+  "rotulo": "Cinta giro C146-1 · ≈ Ø220 × 14",
+  "fonte": "foto (proporções estimadas)"
+ },
+ "1213": {
+  "rotulo": "Engr. 70 dentes S/40 C422 · Z70 · m ≈ 2 · ≈ Ø144 × 8",
+  "fonte": "foto + descrição (Z70)"
+ },
+ "1214": {
+  "rotulo": "Engr. 56 dentes S/40 C421 · Z56 · m ≈ 2 · ≈ Ø116 × 8",
+  "fonte": "foto + descrição (Z56)"
+ },
+ "1215": {
+  "rotulo": "Engr. 40 dentes S/40 C434 · Z40 · m ≈ 2 · ≈ Ø84 × 8",
+  "fonte": "foto + descrição (Z40)"
+ },
+ "1216": {
+  "rotulo": "Tampa cx. pesada S/40 C432 · ≈240 mm",
+  "fonte": "foto"
+ },
+ "1217": {
+  "rotulo": "Casco cx. pesada S/40 C433 · ≈240 mm",
+  "fonte": "foto"
+ },
+ "1218": {
+  "rotulo": "Engr. 66 dentes S/OURO C250-1 · Z66 · m ≈ 2 · ≈ Ø136 × 8",
+  "fonte": "foto + descrição (Z66)"
+ },
+ "1219": {
+  "rotulo": "Engr. 54 dentes S/OURO C255-1 · Z54 · m ≈ 2 · ≈ Ø112 × 8",
+  "fonte": "foto + descrição (Z54)"
+ },
+ "1220": {
+  "rotulo": "Tampa cx. pesada S/Ouro C257-B · ≈190 mm",
+  "fonte": "foto"
+ },
+ "1221": {
+  "rotulo": "Tampa cx. pesada S/Ouro C257-1 (casco) · ≈190 mm",
+  "fonte": "foto"
+ },
+ "1222": {
+  "rotulo": "Engr. grande giro C344-10 · Z ≈ 50 · m ≈ 4 · ≈ Ø208",
+  "fonte": "foto (Z contado, proporções)"
+ },
+ "1223": {
+  "rotulo": "Engr. pequena giro C344-27 · Z12 · m ≈ 4 · ≈ Ø58 × 34",
+  "fonte": "foto (Z contado, proporções)"
+ },
+ "1224": {
+  "rotulo": "Pinhão do giro C344-20-1 · ≈ Ø27 × 180 mm · rosca ≈ M16",
+  "fonte": "foto (proporções estimadas)"
+ },
+ "1225": {
+  "rotulo": "Bucha do pinhão C344-19 · ≈Ø58 × ≈120 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1226": {
+  "rotulo": "Bucha giro pinhão C-344-20-2 · ≈Ø55 × ≈70 mm",
+  "fonte": "foto (medidas estimadas por proporção)"
+ },
+ "1227": {
+  "rotulo": "Trava do trinco C416 · ≈96 × 20",
+  "fonte": "foto"
+ },
+ "1228": {
+  "rotulo": "Mancal intermediário (Imoto) · anel ≈Ø110 × 80 c/ orelha roscada",
+  "fonte": "foto"
+ },
+ "1229": {
+  "rotulo": "Bucha do mancal intermediário S/Ouro · plástico branco ≈Ø70 × Ø40 × 56",
+  "fonte": "foto"
+ },
+ "1230": {
+  "rotulo": "Bucha do mancal intermediário S/40 · plástico branco ≈Ø76 × Ø54 × 50",
+  "fonte": "foto"
+ },
+ "1237": {
+  "rotulo": "Respiro cx. transmissão · latão · sext. ≈25 · rosca ≈1/2\"",
+  "fonte": "foto"
+ },
+ "1243": {
+  "rotulo": "Kit reparo pistão (Imoto) · vedação ≈Ø61 + 4 O-rings",
+  "fonte": "foto"
+ },
+ "1244": {
+  "rotulo": "Curva c/ suporte (Imoto) · gomada, boca ≈Ø340",
+  "fonte": "foto"
+ },
+ "1245": {
+  "rotulo": "Curva s/ suporte (Imoto) · gomada, boca ≈Ø360, flange 12 furos",
+  "fonte": "foto"
+ }
+}
